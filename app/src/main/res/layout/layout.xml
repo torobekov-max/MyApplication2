@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/foto"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/resource__" />
+
+
+    <TextView
+        android:id="@+id/pusto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="                                                                              "
+        android:textSize="15dp"
+        app:layout_constraintStart_toEndOf="@id/bar1"/>
+
+    <ImageView
+        android:id="@+id/f"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/logo_icon_1"
+        app:layout_constraintStart_toEndOf="@id/bar1"
+        tools:layout_editor_absoluteY="20dp"/>
+
+    <TextView
+        android:id="@+id/$"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" Enver"
+        android:textSize="20dp"
+        app:layout_constraintStart_toEndOf="@id/f"
+        tools:layout_editor_absoluteY="25dp" />
+    <TextView
+        android:id="@+id/$"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="                         ____\n                            __\n                              _"
+        android:textSize="8dp"
+        app:layout_constraintStart_toEndOf="@id/bar3"
+        tools:layout_editor_absoluteY="25dp" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bar1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="end"
+        app:constraint_referenced_ids="foto"
+        />
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bar2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="f"
+        />
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bar3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="end"
+        app:constraint_referenced_ids="pusto"
+        />
+
+
+
+
+    <LinearLayout
+        android:id="@+id/vido"
+        android:layout_width="290dp"
+        android:layout_height="290dp"
+        app:layout_constraintStart_toEndOf="@+id/bar1"
+        app:layout_constraintTop_toTopOf="@+id/bar2"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:id="@+id/$"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="\nBuild Your\nAwesome\nPlatform"
+            android:textSize="35dp"/>
+        <TextView
+            android:id="@+id/$1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="\nEnver studio is a digital studio that offers\nseveral services such as UI/UX Design to\ndevelopers, we will provide the best service\nfor those of you who use our services."
+            android:textSize="15dp"/>
+
+    </LinearLayout>
+
+
+
+
+
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bar4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="vido"
+        />
+
+    <Button
+        android:id="@+id/com1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@+id/bar1"
+        app:layout_constraintTop_toTopOf="@+id/bar4"
+        android:text="Our Services"
+        />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bar5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="com1"
+        />
+    <ImageView
+        android:id="@+id/com2"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@drawable/group_162534"
+        app:layout_constraintStart_toEndOf="@+id/bar1"
+        app:layout_constraintTop_toTopOf="@+id/bar5" />
+
+    <ImageView
+        android:id="@+id/com10"
+        android:layout_width="298dp"
+        android:layout_height="852dp"
+        android:src="@drawable/group_162551"
+        app:layout_constraintStart_toEndOf="@+id/bar1"
+        app:layout_constraintTop_toTopOf="@+id/bar5" />
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bar6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="com2"
+        />
+
+    <TextView
+        android:id="@+id/com3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="\n\n         The Service We\n         Provide For You"
+        android:textSize="25dp"
+        app:layout_constraintStart_toEndOf="@+id/bar1"
+        app:layout_constraintTop_toTopOf="@+id/bar6" />
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bar7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="com3"
+        />
+
+    <ImageView
+        android:id="@+id/com4"
+        android:layout_width="300dp"
+        android:layout_height="1600dp"
+        android:src="@drawable/frame_162460__2_"
+        app:layout_constraintStart_toEndOf="@+id/bar1"
+        app:layout_constraintTop_toTopOf="@+id/bar7" />
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bar8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="com4"
+        />
+
+    <ImageView
+        android:id="@+id/com5"
+        android:layout_width="299dp"
+        android:layout_height="600dp"
+        android:src="@drawable/group_162542"
+        app:layout_constraintStart_toEndOf="@+id/bar1"
+        app:layout_constraintTop_toTopOf="@+id/bar8" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bar9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="com5"
+        />
+
+    <ImageView
+        android:id="@+id/com6"
+        android:layout_width="299dp"
+        android:layout_height="600dp"
+        android:src="@drawable/group_162550__2_"
+        app:layout_constraintStart_toEndOf="@+id/bar1"
+        app:layout_constraintTop_toTopOf="@+id/bar9" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
